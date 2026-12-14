@@ -8,12 +8,6 @@
   <samp>root@bashie:~$ ./system_status.sh --verbose</samp>
 </p>
 
-<!-- 3. RED TEAM NAVIGATION MAP (Interactive look) -->
-<h2 align="center">📟 Terminal Access Modules</h2>
-<p align="center">
-  <a href="https://github.com/bashhie/bashhie"><img src="https://raw.githubusercontent.com/Mayccoll/Gamer/master/Lines/llamas-lines-gif.gif" width="100%" /></a>
-</p>
-
 <!-- 4. DYNAMIC VITAL TABLE (Enhanced with Shadcn-like styling) -->
 <table align="center" border="0" cellspacing="10" style="background:rgba(0,0,0,0.5); padding:15px; border-radius:10px;">
   <tr>
@@ -24,7 +18,6 @@
 </table>
 
 <!-- 5. ARCHITECTURAL VITAL STATS -->
-<h2 align="center">📊 Real-Time Vitals</h2>
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=bashhie&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bashhie&layout=compact&theme=radical&hide_border=true" />
