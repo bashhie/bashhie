@@ -8,10 +8,6 @@
   <samp>root@bashie:~$ ./system_status.sh --verbose</samp>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=00FF00&center=true&vCenter=true&width=900&lines=Access+Level:+Red+Team+Operator;Status:+Active;Objective:+Precision+Surgical+Recon;Environment:+Linux+Kernel+Exploitation" />
-</p>
-
 <!-- 3. RED TEAM NAVIGATION MAP (Interactive look) -->
 <h2 align="center">📟 Terminal Access Modules</h2>
 <p align="center">
