@@ -23,18 +23,6 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bashhie&layout=compact&theme=radical&hide_border=true" />
 </p>
 
-<!-- 6. THE "LIMIT-BREAKER" FOOTER (Added Easter Egg Link) -->
-<h2 align="center">📫 Secure Channel</h2>
-<p align="center">
-  <a href="https://github.com/bashhie"><img src="https://img.shields.io/badge/GitHub-Profile-white?style=for-the-badge&logo=github"></a>
-  <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-Secure_Comm-red?style=for-the-badge&logo=gmail"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/bashhie/bashhie">
-    <img src="https://raw.githubusercontent.com/HiradEmami/readme-ux-kit/master/assets/icons/devops/icon_heartbeat_node.svg" width="30px" />
-  </a>
-</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&width=100" />
